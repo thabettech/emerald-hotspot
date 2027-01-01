@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="windows-1256" />
+	<meta name="theme-color" content="#673ab7" />
+	<link rel="apple-touch-icon" sizes="76x76" href="assets/img/apple-icon.png">
+	<link rel="icon" type="image/png" href="assets/img/favicon.png">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+
+    <title>تسجيل الدخول</title>
+	
+	<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport' /> 
+
+	<link rel="stylesheet" href="assets/css/assets.css" />
+	<link rel="stylesheet" type="text/css" href="assets/fonts/Almarai.css" />
+	<link rel="stylesheet" href="assets/css/fontello.css" />
+    <script src="assets/js/hotCookie.min.js"></script>
+    <script src="assets/js/hotInImprover.min.js"></script>
+	<link rel="stylesheet" href="assets/css/style.css">
+	<link rel="stylesheet" href="assets/css/chik.css">
+	<script type="text/javascript" src="assets/js/label.js"></script>
+	<script src="assets/js/jquery-1.11.2.min.js"></script>
+	<script src="assets/js/hotBlocker.min.js" login-error="$(error)" try-count="3" block-time="1"></script>
+
+
+	 
+</head>
+
+$(if chap-id)
+	<form name="sendin" action="$(link-login-only)" method="post">
+		<input type="hidden" name="username" />
+		<input type="hidden" name="password" />
+		<input type="hidden" name="dst" value="$(link-orig)" />
+		<input type="hidden" name="popup" value="true" />
+	</form>
+	
+	<script type="text/javascript" src="/md5.js"></script>
+	<script type="text/javascript">
+	//<!--
+	    function doLogin() {
+		document.sendin.username.value = document.login.username.value;
+		document.sendin.password.value = hexMD5('$(chap-id)' + document.login.password.value + '$(chap-challenge)');
+		document.sendin.submit();
+		return false;
+	    }
+	//-->
+	</script>
+$(endif)
+
+<!-- بداية كود الوضع الليلي-->
+
+<style type='text/css'> /* Night Mode */ .nightly{color:#999;font-size:13px} .Switchbtn{position:fixed;text-align:center;display:inline-block;align-items:center;z-index:100;left:20px;top:20px} .togglenight{display:none;} .togglenight + .togglenight-btn{outline:0;display:inline-block;width:45px;height:10px;position:relative;cursor:pointer;margin-right:5px;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;} .togglenight + .togglenight-btn:after,.togglenight + .togglenight-btn:before{position:relative;display:block;content:"";width:50%;height:100%} .togglenight-switch + .togglenight-btn{background:#d5d2fc;border-radius:99em;transition:all .4s ease} .togglenight-switch + .togglenight-btn:after{content:'';border-radius:100px;background:#887fff;transition:right 0.3s cubic-bezier(0.175,0.885,0.32,1.275),padding 0.3s ease,margin 0.3s ease;position:absolute;width:20px;height:20px;top:-5px;right:0;box-shadow:0 3px 6px rgba(0,0,0,0.16),0 3px 6px rgba(0,0,0,0.23)} .togglenight-switch:checked + .togglenight-btn{background:rgba(255,255,255,.15)} .togglenight:checked + .togglenight-btn:after{content:'';right:55%;background:#ff9f43} .nightmode{background:#202124;color:rgba(255,255,255,.7)} .nightmode a{color:rgba(255,255,255,.7)!important} .nightmode a:hover{color:rgba(255,255,255,.4)!important}
+.nightmode .class-baru{}
+.nightmode .class-baru{}
+.nightmode .form{background-color:#202124;}
+.nightmode .submit button {background:#101;}
+.nightmode .back button {background:#101;}
+.nightmode .trial {background:#101;}
+.nightmode .social-icon {background:#101;}
+.nightmode .social-icon.facebook:hover {background:#101;}
+.nightmode .social-icon.dollar:hover {background:#101;}
+.nightmode .social-icon.gplus:hover {background:#101;}
+.nightmode .social-icon.location:hover {background:#101;}
+.nightmode .copyright {background:#101;}
+.nightmode .marque {background:#101;}
+.nightmode .banner {background:#202124;}
+.nightmode .form .input-group .input-field input {color:#fff;}
+.nightmode .modal {background:#202124;}
+.nightmode .bnr {background:#202124;}
+.nightmode .b12 button {background:#101;}
+.nightmode .b13 button {background:#101;}
+.nightmode .b14 button {background:#101;}
+
+</style>
+
+
+<!-- نهاية كود الوضع الليلي-->
+
+<body>
+<!-- /كود لوغو خارج البنر-->
+
+                  <!--<div class="logo-basheer"><img src="assets/img/logo.svg"></div>-->
+				  
+<!-- /نهاية كود اللوغو--> 
+
+<!-- /بداية كود الايقونات-->
+        <div class="bnr">
+        <div class="banner2">
+                <div class="floated">
+                        <a href="prices.html"><div class="social-icon dollar">
+                            <i class="icon-dollar"></i>
+                        </div></a>
+                       <!-- <a href="https://www.facebook.com/basel.alkabor"><div class="social-icon facebook">
+                            <i class="icon-facebook"></i>
+                        </div></a>-->
+                        <div class="social-icon gplus" onclick="document.getElementById('alert-phone').style.display = ('block')">
+                            <i class="icon-whatsapp"></i>
+                        </div>
+                        <div class="social-icon location" onclick="document.getElementById('alert-location').style.display = ('block')">
+                            <i class="icon-location"></i>
+                        </div>
+                    </div>
+        </div>
+		<div class='Switchbtn'> <span class='nightly'>الوضع الليلي</span> <input class='togglenight togglenight-switch' id='nightmode' type='checkbox'/> <label class='togglenight-btn' for='nightmode'/></div>
+<script type='text/javascript'>
+//<![CDATA[
+// Night Mode
+$("#nightmode").click(function(){$("body").toggleClass("nightmode")}),$("body").toggleClass(localStorage.toggled),$("#nightmode").click(function(){"nightmode"!=localStorage.toggled?($("body").toggleClass("nightmode",!0),localStorage.toggled="nightmode"):($("body").toggleClass("nightmode",!1),localStorage.toggled="")});
+//]]>
+</script>
+		<!-- /نهاية كود الايقونات-->
+		</div>
+<br>
+<br>
+<br>
+<br>
+    <!-- سكربت خاص بالساعة-->
+<div id="clock">Loading...</div>  <script type="text/javascript">  function refrClock()  {  var d=new Date();  var s=d.getSeconds();  var m=d.getMinutes();  var h=d.getHours();  var day=d.getDay();  var date=d.getDate();  var month=d.getMonth();  var year=d.getFullYear();  var days=new Array("الاحد","الاثنين","الثلاثاء","الاربعاء","الخميس","الجمعة","السبت");  var months=new Array("يناير","فبراير","مارس","ابريل","ماي","يونيو","يوليو","اغسطس","سبتمبر","اكتوبر","نوفمبر","ديسمبر");  var am_pm;  if (s<10) {s="0" + s}  if (m<10) {m="0" + m}  if (h>12) {h-=12;am_pm = "مساءً."}  else {am_pm="صباحاً."}  if (h<10) {h="0" + h}  document.getElementById("clock").innerHTML=days[day] + " " + date + " من " + months[month] + " " + year + "   |   الساعة الان " + h + ":" + m + ":" + s + " " + am_pm;  setTimeout("refrClock()",1000);  }  refrClock();</script>
+
+ <!-- نهاية الكود-->
+	
+    <div class="form">
+      <div class="banner">
+	  <!-- /كود لوغو داخل البنر-->
+       <!--<div class="logo-basheer">
+        <img src="assets/img/labtop.svg" />
+    </div>-->
+	   <!-- /نهاية الكود-->
+	   <!-- /بداية كود اسم الشبكة داخل البنر-->
+             <div><h1 class="animate" >ابن المصرية</h1></div>
+			
+	<br>
+        </div>
+		<!-- /نهاية الكود-->
+		<!-- /بداية كود شريط اخباري-->
+		<div class="marque">
+        <marquee direction="right" onMouseOver="this.stop();" onMouseOut="this.start();" div class="gif"> ...::::  أهلا بكم في شبكة ابن المصرية نت<img width="50"  src="img/new.gif" align="absmiddle"/> سرعات تناسب جميع الاحجام وثبات في السرعات<img width="50" src="img/new.gif" align="absmiddle"/>يوجد حماية لمنع أختراق الحسابات<img width="50"  src="img/new.gif" align="absmiddle"/>  ننصح بالاحتفاط بالكرت حتى ينتهي فلسنا مسؤولين عن نسيان الرمز <img width="50" src="img/new.gif" align="absmiddle"/>أهلا بكم ودمتم سالمين<img width="50" src="img/new.gif" align="absmiddle"/>  نتمنى لكم قضاء اجمل واسعد الاوقات معنا وفي حالة اي خلل فني لاتتردد في التواصل معنا   ::::... <img width="50" src="img/new.gif" align="absmiddle"&nbsp; /> 
+        </marquee>
+    </div>
+	<!-- /نهاية كود الشريط الاخباري-->
+	
+		
+		<!-- /بداية كود تسجيل الدخول-->
+        <div class="floated">
+		<p class="b12" ><button  onclick="voucher();" >بالكرت</button> </p>
+        <p class="b13" ><button  onclick="member();" >كمستخدم</button> </p>
+		</div>
+		<form name="login" action="$(link-login-only)" method="post"
+		      $(if chap-id) onSubmit="return doLogin()" $(endif)>	
+		   <input type="hidden" name="dst" value="$(link-orig)" />
+		   <input type="hidden" name="popup" value="true" />
+		 <p class="b12" ><button onclick="window.location='https://laksa19.github.io/myqr';">QR Code</button><p/>
+            <div class="input-group">		   
+            <div class="input-field">
+		    <input   id="username" id='uname' name="username" type="text" autocomplete="off" required improve-input rm-white-spaces to-lower to-arabic-numbers />
+            </div>
+            <div class="input-field">
+            <input id="password" id='paswd'  name="password"  placeholder="كلمة السر" autocomplete="off" type="hidden">
+            </div>
+            <div id="toggles">
+				   <input type="checkbox" name="checkbox1" id="remember" class="ios-toggle" value="ON" checked/>
+				   <label for="remember" class="checkbox-label" data-off="لا تتذكرني" data-on="تذكرني"></label>
+				 </div>
+            
+            <div class="submit">
+                <button onclick='return rem();' type="submit">تسجيل الدخول<i class="icon-login"></i></button>
+			</div>
+			        $(if trial == 'yes')
+	                    <a href="$(link-login-only)?dst=$(link-orig-esc)&amp;username=T-$(mac-esc)">
+	                        <div class="trial"><span>تجربة الإنترنت</div></a>
+					<p>$(endif)
+		        </p>
+        </form>
+    </div>
+   <!-- /نهاية كود تسجيل الدخول-->
+   
+
+    
+				
+  <footer class="copyright2">
+		<tr>
+			<td style="height: 20px;" align="center" valign="center">
+				<font style="background:rgba(0,0,0,0.4);color: #FFF;font-size: 11px;">
+					Developed &amp; Powered By 
+				<a target="_blank" style="color: lime;" href="https://www.mhtrfsyria.com">
+				MHTRF SYRIA &copy; 2022</a>
+					<b style="color: #FFFF00; font-size: 9px;"><br />[we are not 
+				responsible for any kind of misuse by this app]</b>
+				</font>
+			</td>
+		</tr>
+  </footer>
+
+ </div>
+
+<!-- /بداية كود شريط الاخطاء-->
+$(if error)
+    <div id="alert-error" class="alert-back" onclick="this.style.display = ('none')">	
+        <div class="modal">
+            <div class="modal-icon error"><i class="icon-error"></i></div>
+            <div class="title error">رسالة خطأ:</div>
+            <div class="modal-clear"></div>
+            <div id="line"></div>
+            <div class="modal-body">
+                <p><script type="text/javascript">
+var error = "$(error)";
+if (error == "simultaneous session limit reached") {
+document.write("لا يمكن تسجيل الدخول أكثر من مرة");
+}
+else if (error == "invalid username or password") {
+document.write("خطأ في إسم المستخدم او كلمة المرور حاول مرة اخرى");
+}
+else if (error == "access denied at this time") {
+document.write("بطاقة سهرة لا يمكن استخدامها في هذا الوقت");
+}
+else if (error == "uptime limit reached") {
+document.write("عذرا لقد انتهى الوقت المتاح لك..");
+}
+else if (error == "invalid password") {
+document.write("تأكد من كتابة كلمة المرور بشكل صحيح");
+}
+else if (error == "no more sessions are allowed for user $(username)") {
+document.write("لا يمكن تسجيل الدخول اكثر من مرة");
+}
+else if (error == "no valid profile found") {
+document.write("لقد انتهت صلاحية هذه البطاقة");
+}
+else if (error == "transfer limit reached") {
+document.write("لا يمكنك تسجيل الدخول , انتهى رصيد هذه البطاقة");
+}
+else if (error == "user $(username) has reached traffic limit") {
+document.write("لا يمكنك تسجيل الدخول , انتهى رصيد هذه البطاقة");
+}
+else if (error == "invalid Calling-Station-Id") {
+document.write("هذا الحساب مقترن بجهاز آخر ");
+}
+else if (error == "user $(username) is not allowed to log in from this MAC address") {
+document.write("هذا الحساب مقترن بجهاز آخر");
+}
+else if(error.search("not found") != -1) {
+document.write("اسم المستخدم غير موجود تأكد من كتابته بشكل صحيح");
+}
+else if (error == "radius timeout") {
+document.write("عزيزي المشترك نعتذر عن انقطاع الخدمة بسبب الصيانة");
+}
+else document.write("$(error)")
+                </script></p>
+            </div>
+        </div>
+    </div>
+$(endif)
+<!-- /نهاية الكود-->
+
+<!-- /بداية كود شريط التواصل-->
+    <div id="alert-phone" class="alert-back" onclick="this.style.display = ('none')">	
+        <div class="modal">
+            <div class="modal-icon phone"><i class="icon-phone"></i></div>
+            <div class="title phone">أتصل بنا:</div>
+            <div class="modal-clear"></div>
+            <div id="line"></div>
+            <div class="modal-body">
+                <div >ادارة  : <p  id="Phone_Admin" >01026780660</p></div>
+            </div>
+        </div>
+    </div>
+<!-- /نهاية الكود-->
+
+<!-- /بداية كود شريط مراكز البيع-->
+    <div id="alert-location" class="alert-back" onclick="this.style.display = ('none')">	
+        <div class="modal">
+            <div class="modal-icon place"><i class="icon-location"></i></div>
+            <div class="title place">الوكلاء و المعتمدين :</div>
+            <div class="modal-clear"></div>
+            <div id="line"></div>
+            <div class="modal-body">
+                <div>0 - <p id="titel"> -- كفرالشيخ   مركز مطوبس  وقف  بحري  قريه  خان  الجني   -- </p></div>
+                <div>1 - <p id="titel0"> </p></div>
+                <div>2 - <p id="titel1" ></p></div>
+                <div>3 - <p id="titel2" > </p></div>
+                <div>4 - <p id="titel3" > </p></div>
+                <div>5 - <p id="titel4" > </p></div>
+                <div>6 - <p id="titel5" > </p></div>
+                <div>7 - <p id="titel6" > </p></div>
+				<div>8 - <p id="titel3" > </p></div>
+                <div>9 - <p id="titel4" > </p></div>
+            </div>
+        </div>
+    </div>
+<!-- /نهاية الكود-->
+
+<script type="text/javascript">
+var host = window.location.hostname;
+document.title = "صفحة تسجيل الدخول" + host, window.onload = voucher();
+function kodevoucher() {
+    var e = document.getElementById("username").value //.toLowerCase(); //.toUpperCase();
+    document.getElementById("username").value = e, document.getElementById("password").value = e
+}
+function voucher() {
+    document.getElementById("username").classList.remove("username"), document.getElementById("username").classList.add("userkv"), document.getElementById("username").focus(), document.getElementById("username").oninput = kodevoucher, document.getElementById("username").placeholder = "أدخل الرقم هنا", document.getElementById("password").type = "hidden", document.getElementById("Informasi").innerHTML = "Masukkan Kode Voucher Lalu Klik Login"
+}
+function member() {
+    document.getElementById("username").classList.remove("userkv"), document.getElementById("username").classList.add("username"), document.getElementById("username").focus(), document.getElementById("username").oninput = "", document.getElementById("username").placeholder = "أسم المستخدم", document.getElementById("password").type = "password", document.getElementById("Informasi").innerHTML = "Masukkan Username dan Password Lalu Klik Login"
+}
+</script>
+
+</body>
+
+</html>
